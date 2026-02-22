@@ -1,0 +1,26 @@
+Acme Support Handbook (Sample Document)
+Version: 1.0
+Last Updated: 2026-02-01
+
+Support Hours
+- Monday to Friday: 9:00 AM to 6:00 PM (local time)
+- Saturday: 10:00 AM to 2:00 PM (local time)
+- Sunday: Closed
+
+Response Time Targets (SLA)
+- Priority 1 (Service Down): first response within 30 minutes
+- Priority 2 (Major Issue): first response within 4 hours
+- Priority 3 (Normal Request): first response within 1 business day
+
+Refund Policy
+- Full refund is available within 14 days of purchase if:
+  1) The customer has used less than 20% of their monthly quota, AND
+  2) The request includes the invoice number, AND
+  3) The account is in good standing (no chargebacks).
+- Refunds typically take 5 to 10 business days to appear on the customer’s statement.
+
+Account Verification
+Before making any account changes (email, password reset, billing updates), support must verify at least ONE:
+- Last 4 digits of the payment method on file, OR
+- The most recent invoice number, OR
+- A one-time code sent to the verified email.
